@@ -50,7 +50,7 @@ Currently working on:
 - modern full stack product engineering
 
 ## Let’s Connect
-- GitHub: https://github.com/ajaysharma3423
+- GitHub: https://github.com/ajaySharma2096
 - LinkedIn: https://linkedin.com/in/ajay-sharma-219b53141
 - Portfolio: https://ajay-kumar-sharma-portfolio.vercel.app/
 - Email: ajaykumarsharma.20196@gmail.com
